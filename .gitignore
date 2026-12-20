@@ -1,4 +1,34 @@
+﻿# Environment, editors & caches
 .venv/
-task1/data/
+.freebuff/
 __pycache__/
 .ipynb_checkpoints/
+*.pkl
+*.parquet
+catboost_info/
+
+# Task 1 local data, caches & intermediate outputs
+task1/data/
+task1/baseline.csv
+task1/submission[0-9].csv
+task1/submission_quick.csv
+task1/submission_nn.csv
+task1/nn_oof.csv
+task1/nn_test.csv
+
+# Task 2 local training/testing scripts, shards & backups
+/bot_v*.py
+/generate_data*.py
+/train_nnue*.py
+/modal_v5.py
+/match_runner.py
+/sf_arena.py
+/test_*.py
+/nnue_dataset*.npz
+/weights.npz
+/kaggle_remaining.tsv.gz
+v6_shards/
+task2/bot_h512_reference.py
+task2/bot_v5_backup.py
+task2/train_policy.py
+task2/weights_v*.npz
