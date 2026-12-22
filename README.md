@@ -1,7 +1,7 @@
-# IITG.ai Square One — Task 1: Chess Elo Prediction
+﻿# IITG.ai Square One - Task 1: Chess Elo Prediction
 
-**Candidate Name:** `<Your Name>`\
-**Roll Number:** `<Your Roll Number>`\
+**Candidate Name:** `Chitla Harshavardhan`\
+**Roll Number:** `260102217`\
 **Kaggle Team Name:** Anantha Shunyatha
 
 ---
@@ -49,11 +49,11 @@ This repository contains the solution for **Task 1 (Chess Player Rating / Elo Pr
 
 ```text
 .
-├── README.md
-└── task1/
-    ├── solution.ipynb       # Complete EDA, cleaning, feature engineering, NN + GBDT training
-    ├── submission.csv       # Final 14,732-row prediction file (id,elo)
-    └── requirements.txt     # Python dependencies for Task 1
+â”œâ”€â”€ README.md
+â””â”€â”€ task1/
+    â”œâ”€â”€ solution.ipynb       # Complete EDA, cleaning, feature engineering, NN + GBDT training
+    â”œâ”€â”€ submission.csv       # Final 14,732-row prediction file (id,elo)
+    â””â”€â”€ requirements.txt     # Python dependencies for Task 1
 ```
 
 ---

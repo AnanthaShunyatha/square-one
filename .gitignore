@@ -32,3 +32,4 @@ task2/bot_h512_reference.py
 task2/bot_v5_backup.py
 task2/train_policy.py
 task2/weights_v*.npz
+task2/policy_weights.npz
